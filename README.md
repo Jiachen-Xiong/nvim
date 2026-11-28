@@ -62,7 +62,8 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 - render-markdown：Markdown 标题、列表、代码块就地渲染。
 - smear-cursor：光标移动的拖尾动画（透明背景下启用 `transparent_bg`）。
 - nvim-ufo：基于 treesitter 的折叠美化。
-- 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.25），tokyonight 开启透明（含浮窗/侧栏），Neovim 不遮挡壁纸。终端设置不在本仓库。
+- 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.15），tokyonight 开启透明（含浮窗/侧栏），Neovim 不遮挡壁纸。终端设置不在本仓库。
+- 启动页（snacks dashboard）：`f` 找文件、`g` 全文搜索、`r` 最近文件、`p` 项目历史；Projects 历史库用系统 `winsqlite3.dll`，不联网下载。
 
 ## Rust
 
