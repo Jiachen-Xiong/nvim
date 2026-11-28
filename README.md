@@ -2,6 +2,8 @@
 
 基于 [LazyVim](https://github.com/LazyVim/LazyVim)。
 
+全部快捷键（Neovim 原生 + LazyVim + 本配置）见 [KEYMAPS.md](KEYMAPS.md)。
+
 ## 安装
 
 1. 安装 [Neovim](https://github.com/neovim/neovim/releases) 0.11 及以上（当前 0.12.6）。
@@ -83,6 +85,7 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 ## 目录
 
 ```
+KEYMAPS.md               全部快捷键（Neovim / LazyVim / 本配置）
 init.lua                 入口
 lua/config/lazy.lua      lazy.nvim 与 LazyVim（含 Rust、dap、界面 extra）
 lua/config/options.lua   选项
