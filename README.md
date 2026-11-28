@@ -60,6 +60,7 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 - mini.animate：滚动、光标、窗口动画，`<leader>ua` 开关。
 - rainbow-delimiters：彩虹括号。
 - render-markdown：Markdown 标题、列表、代码块就地渲染。
+- 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.25），tokyonight 开启透明，Neovim 不遮挡壁纸。终端设置不在本仓库。
 
 ## Rust
 
@@ -89,6 +90,7 @@ lua/plugins/snacks.lua   文件浏览器
 lua/plugins/surround.lua 环绕符号
 lua/plugins/rust.lua     Rust 调试适配器（Windows codelldb 路径修正）
 lua/plugins/ui.lua       彩虹括号、Markdown 渲染
+lua/plugins/colorscheme.lua  tokyonight 透明背景
 clang-format             clang-format 风格
 curl/.curlrc             curl 配置（关闭证书吊销检查）
 ```
