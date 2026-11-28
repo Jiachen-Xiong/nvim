@@ -37,6 +37,8 @@
 | `<leader>ch` | C/C++ 源文件与头文件切换 |
 | `<leader>cR` | Rust 代码操作 |
 | `<leader>dr` | Rust 调试目标（非 Rust 文件为调试 REPL） |
+| `<leader>ua` | 动画开关（mini.animate） |
+| `<leader>ut` | 顶部上下文开关（treesitter-context） |
 | `gd` / `gD` / `gr` / `gI` / `gy` | 定义 / 声明 / 引用 / 实现 / 类型定义 |
 | `K` | 悬停文档 |
 | `gra` / `grn` / `grr` | 代码操作 / 重命名 / 引用 |
@@ -49,6 +51,15 @@
 - 识别 UTF-8、GBK、GB18030（Keil/MDK 工程源码）。
 - 复制内容进入系统剪贴板。
 - `lazy-lock.json` 固定插件版本。
+
+## 界面
+
+LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表盘/通知/缩进线），另启用：
+
+- treesitter-context：顶部固定显示当前函数/类的上下文，`<leader>ut` 开关。
+- mini.animate：滚动、光标、窗口动画，`<leader>ua` 开关。
+- rainbow-delimiters：彩虹括号。
+- render-markdown：Markdown 标题、列表、代码块就地渲染。
 
 ## Rust
 
@@ -69,7 +80,7 @@
 
 ```
 init.lua                 入口
-lua/config/lazy.lua      lazy.nvim 与 LazyVim（含 Rust 语言包）
+lua/config/lazy.lua      lazy.nvim 与 LazyVim（含 Rust、dap、界面 extra）
 lua/config/options.lua   选项
 lua/config/autocmds.lua  保存补末行空行
 lua/plugins/lsp.lua      clangd
@@ -77,6 +88,7 @@ lua/plugins/blink.lua    补全
 lua/plugins/snacks.lua   文件浏览器
 lua/plugins/surround.lua 环绕符号
 lua/plugins/rust.lua     Rust 调试适配器（Windows codelldb 路径修正）
+lua/plugins/ui.lua       彩虹括号、Markdown 渲染
 clang-format             clang-format 风格
 curl/.curlrc             curl 配置（关闭证书吊销检查）
 ```
