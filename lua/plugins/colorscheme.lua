@@ -10,6 +10,12 @@ return {
                 sidebars = "transparent",
                 floats = "transparent",
             },
+            -- 内联类型提示（rust-analyzer 的 i32 等）默认带实心底色，会挡壁纸。
+            on_highlights = function(hl)
+                if hl.LspInlayHint then
+                    hl.LspInlayHint.bg = nil
+                end
+            end,
         },
     },
 }
