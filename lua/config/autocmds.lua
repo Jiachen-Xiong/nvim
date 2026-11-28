@@ -1,4 +1,4 @@
--- 保存后保证文件以空行结尾。
+-- 保存前去掉末尾多余的空行（文件以单个换行结尾）。
 
 local skip_filetypes = {
     gitcommit = true,
@@ -15,25 +15,26 @@ local function should_skip(buf)
         or vim.api.nvim_buf_get_name(buf) == ""
 end
 
-local function ensure_blank_last_line(buf)
-    if not vim.api.nvim_buf_is_valid(buf) or should_skip(buf) then
-        return
-    end
-
+local function trim_trailing_blank_lines(buf)
     local lines = vim.api.nvim_buf_get_lines(buf, 0, -1, false)
-    if #lines == 0 or lines[#lines] == "" then
+
+    local last = #lines
+    while last > 0 and vim.trim(lines[last]) == "" do
+        last = last - 1
+    end
+
+    if last == 0 or last == #lines then
         return
     end
 
-    vim.api.nvim_buf_set_lines(buf, #lines, #lines, false, { "" })
-    vim.api.nvim_buf_call(buf, function()
-        pcall(vim.cmd, "silent noautocmd write")
-    end)
+    vim.api.nvim_buf_set_lines(buf, last, -1, false, {})
 end
 
-vim.api.nvim_create_autocmd("BufWritePost", {
-    group = vim.api.nvim_create_augroup("UserBlankLastLine", { clear = true }),
+vim.api.nvim_create_autocmd("BufWritePre", {
+    group = vim.api.nvim_create_augroup("UserTrimEof", { clear = true }),
     callback = function(event)
-        ensure_blank_last_line(event.buf)
+        if vim.api.nvim_buf_is_valid(event.buf) and not should_skip(event.buf) then
+            trim_trailing_blank_lines(event.buf)
+        end
     end,
 })
