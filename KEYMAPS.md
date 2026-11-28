@@ -10,7 +10,7 @@
 - 模式：`n` 普通，`x` 可视，`s` 选择，`o` 操作符等待，`i` 插入，`t` 终端，`c` 命令行
 - `<leader>` = 空格
 - `<Lua>` = 由插件 Lua 回调执行；其余列是映射到的按键序列或命令
-- 第二章的“说明”为插件作者原文（英文）
+- 第二章的“说明”已由插件作者的英文描述翻译为中文
 
 ## 一、本配置的键位
 
@@ -107,381 +107,381 @@
 
 ## 二、全部已生效映射（自动导出，共 433 条）
 
-按按键字典序排列。“说明”里的英文即插件作者的描述。
+按按键字典序排列。说明已翻译为中文；`:help` 开头的原生默认映射保留原文。
 
 | 键 | 模式 | 说明 | 映射到 |
 | --- | --- | --- | --- |
-| `<leader> ` | n | Find Files (Root Dir) | `<Lua>` |
-| `<leader>,` | n | Buffers | `<Lua>` |
-| `<leader>-` | n | Split Window Below | `<C-W>s` |
-| `<leader>.` | n | Toggle Scratch Buffer | `<Lua>` |
-| `<leader>/` | n | Grep (Root Dir) | `<Lua>` |
-| `<leader>:` | n | Command History | `<Lua>` |
-| `<leader><Tab><Tab>` | n | New Tab | `<Cmd>tabnew<CR>` |
-| `<leader><Tab>[` | n | Previous Tab | `<Cmd>tabprevious<CR>` |
-| `<leader><Tab>]` | n | Next Tab | `<Cmd>tabnext<CR>` |
-| `<leader><Tab>d` | n | Close Tab | `<Cmd>tabclose<CR>` |
-| `<leader><Tab>f` | n | First Tab | `<Cmd>tabfirst<CR>` |
-| `<leader><Tab>l` | n | Last Tab | `<Cmd>tablast<CR>` |
-| `<leader><Tab>o` | n | Close Other Tabs | `<Cmd>tabonly<CR>` |
-| `<leader>?` | n | Buffer Keymaps (which-key) | `<Lua>` |
-| `<leader>E` | n | Explorer Snacks (cwd) | ` fE` |
-| `<leader>K` | n | Keywordprg | `<Cmd>norm! K<CR>` |
-| `<leader>L` | n | LazyVim Changelog | `<Lua>` |
-| `<leader>S` | n | Select Scratch Buffer | `<Lua>` |
-| `<leader>`` | n | Switch to Other Buffer | `<Cmd>e #<CR>` |
-| `<leader>bD` | n | Delete Buffer and Window | `<Cmd>:bd<CR>` |
-| `<leader>bP` | n | Delete Non-Pinned Buffers | `<Cmd>BufferLineGroupClose ungrouped<CR>` |
-| `<leader>bb` | n | Switch to Other Buffer | `<Cmd>e #<CR>` |
-| `<leader>bd` | n | Delete Buffer | `<Lua>` |
-| `<leader>bi` | n | Delete Invisible Buffers | `<Lua>` |
-| `<leader>bj` | n | Pick Buffer | `<Cmd>BufferLinePick<CR>` |
-| `<leader>bl` | n | Delete Buffers to the Left | `<Cmd>BufferLineCloseLeft<CR>` |
-| `<leader>bo` | n | Delete Other Buffers | `<Lua>` |
-| `<leader>bp` | n | Toggle Pin | `<Cmd>BufferLineTogglePin<CR>` |
-| `<leader>br` | n | Delete Buffers to the Right | `<Cmd>BufferLineCloseRight<CR>` |
-| `<leader>cF` | n | Format Injected Langs | `<Lua>` |
-| `<leader>cF` | x | Format Injected Langs | `<Lua>` |
-| `<leader>cS` | n | LSP references/definitions/... (Trouble) | `<Cmd>Trouble lsp toggle<CR>` |
-| `<leader>cd` | n | Line Diagnostics | `<Lua>` |
-| `<leader>cf` | n | Format | `<Lua>` |
-| `<leader>cf` | x | Format | `<Lua>` |
-| `<leader>cm` | n | Mason | `<Cmd>Mason<CR>` |
-| `<leader>cs` | n | Symbols (Trouble) | `<Cmd>Trouble symbols toggle<CR>` |
-| `<leader>dB` | n | Breakpoint Condition | `<Lua>` |
-| `<leader>dC` | n | Run to Cursor | `<Lua>` |
-| `<leader>dO` | n | Step Over | `<Lua>` |
-| `<leader>dP` | n | Pause | `<Lua>` |
-| `<leader>da` | n | Run with Args | `<Lua>` |
-| `<leader>db` | n | Toggle Breakpoint | `<Lua>` |
-| `<leader>dc` | n | Run/Continue | `<Lua>` |
-| `<leader>de` | n | Eval | `<Lua>` |
-| `<leader>de` | x | Eval | `<Lua>` |
-| `<leader>dg` | n | Go to Line (No Execute) | `<Lua>` |
-| `<leader>di` | n | Step Into | `<Lua>` |
-| `<leader>dj` | n | Down | `<Lua>` |
-| `<leader>dk` | n | Up | `<Lua>` |
-| `<leader>dl` | n | Run Last | `<Lua>` |
-| `<leader>do` | n | Step Out | `<Lua>` |
-| `<leader>dph` | n | Toggle Profiler Highlights | `<Lua>` |
-| `<leader>dpp` | n | Toggle Profiler | `<Lua>` |
-| `<leader>dps` | n | Profiler Scratch Buffer | `<Lua>` |
-| `<leader>dr` | n | Toggle REPL | `<Lua>` |
-| `<leader>ds` | n | Session | `<Lua>` |
-| `<leader>dt` | n | Terminate | `<Lua>` |
-| `<leader>du` | n | Dap UI | `<Lua>` |
-| `<leader>dw` | n | Widgets | `<Lua>` |
-| `<leader>e` | n | Explorer Snacks (root dir) | ` fe` |
-| `<leader>fB` | n | Buffers (all) | `<Lua>` |
-| `<leader>fE` | n | Explorer Snacks (cwd) | `<Lua>` |
-| `<leader>fF` | n | Find Files (cwd) | `<Lua>` |
-| `<leader>fR` | n | Recent (cwd) | `<Lua>` |
-| `<leader>fT` | n | Terminal (cwd) | `<Lua>` |
-| `<leader>fb` | n | Buffers | `<Lua>` |
-| `<leader>fc` | n | Find Config File | `<Lua>` |
-| `<leader>fe` | n | Explorer Snacks (root dir) | `<Lua>` |
-| `<leader>ff` | n | Find Files (Root Dir) | `<Lua>` |
-| `<leader>fg` | n | Find Files (git-files) | `<Lua>` |
-| `<leader>fn` | n | New File | `<Cmd>enew<CR>` |
-| `<leader>fp` | n | Projects | `<Lua>` |
-| `<leader>fr` | n | Recent | `<Lua>` |
-| `<leader>ft` | n | Terminal (Root Dir) | `<Lua>` |
-| `<leader>gB` | n | Git Browse (open) | `<Lua>` |
-| `<leader>gB` | x | Git Browse (open) | `<Lua>` |
-| `<leader>gD` | n | Git Diff (origin) | `<Lua>` |
-| `<leader>gI` | n | GitHub Issues (all) | `<Lua>` |
-| `<leader>gL` | n | Git Log (cwd) | `<Lua>` |
-| `<leader>gP` | n | GitHub Pull Requests (all) | `<Lua>` |
+| `<leader> ` | n | 查找文件（项目根） | `<Lua>` |
+| `<leader>,` | n | 缓冲区列表 | `<Lua>` |
+| `<leader>-` | n | 在下方分屏 | `<C-W>s` |
+| `<leader>.` | n | 开关草稿缓冲区 | `<Lua>` |
+| `<leader>/` | n | 全文搜索（项目根） | `<Lua>` |
+| `<leader>:` | n | 命令历史 | `<Lua>` |
+| `<leader><Tab><Tab>` | n | 新建标签页 | `<Cmd>tabnew<CR>` |
+| `<leader><Tab>[` | n | 上一个标签页 | `<Cmd>tabprevious<CR>` |
+| `<leader><Tab>]` | n | 下一个标签页 | `<Cmd>tabnext<CR>` |
+| `<leader><Tab>d` | n | 关闭标签页 | `<Cmd>tabclose<CR>` |
+| `<leader><Tab>f` | n | 第一个标签页 | `<Cmd>tabfirst<CR>` |
+| `<leader><Tab>l` | n | 最后一个标签页 | `<Cmd>tablast<CR>` |
+| `<leader><Tab>o` | n | 关闭其他标签页 | `<Cmd>tabonly<CR>` |
+| `<leader>?` | n | 当前缓冲区键位（which-key） | `<Lua>` |
+| `<leader>E` | n | 文件浏览器（当前目录） | ` fE` |
+| `<leader>K` | n | 关键字程序（K 原义） | `<Cmd>norm! K<CR>` |
+| `<leader>L` | n | LazyVim 更新日志 | `<Lua>` |
+| `<leader>S` | n | 选择草稿缓冲区 | `<Lua>` |
+| `<leader>`` | n | 切换到另一个缓冲区 | `<Cmd>e #<CR>` |
+| `<leader>bD` | n | 删除缓冲区及窗口 | `<Cmd>:bd<CR>` |
+| `<leader>bP` | n | 删除未固定的缓冲区 | `<Cmd>BufferLineGroupClose ungrouped<CR>` |
+| `<leader>bb` | n | 切换到另一个缓冲区 | `<Cmd>e #<CR>` |
+| `<leader>bd` | n | 删除缓冲区 | `<Lua>` |
+| `<leader>bi` | n | 删除不可见缓冲区 | `<Lua>` |
+| `<leader>bj` | n | 选择缓冲区 | `<Cmd>BufferLinePick<CR>` |
+| `<leader>bl` | n | 删除左侧缓冲区 | `<Cmd>BufferLineCloseLeft<CR>` |
+| `<leader>bo` | n | 删除其他缓冲区 | `<Lua>` |
+| `<leader>bp` | n | 固定 / 取消固定缓冲区 | `<Cmd>BufferLineTogglePin<CR>` |
+| `<leader>br` | n | 删除右侧缓冲区 | `<Cmd>BufferLineCloseRight<CR>` |
+| `<leader>cF` | n | 格式化内嵌语言 | `<Lua>` |
+| `<leader>cF` | x | 格式化内嵌语言 | `<Lua>` |
+| `<leader>cS` | n | LSP 引用/定义等（Trouble） | `<Cmd>Trouble lsp toggle<CR>` |
+| `<leader>cd` | n | 当前行诊断 | `<Lua>` |
+| `<leader>cf` | n | 格式化 | `<Lua>` |
+| `<leader>cf` | x | 格式化 | `<Lua>` |
+| `<leader>cm` | n | Mason（工具管理） | `<Cmd>Mason<CR>` |
+| `<leader>cs` | n | 符号列表（Trouble） | `<Cmd>Trouble symbols toggle<CR>` |
+| `<leader>dB` | n | 条件断点 | `<Lua>` |
+| `<leader>dC` | n | 运行到光标处 | `<Lua>` |
+| `<leader>dO` | n | 单步越过 | `<Lua>` |
+| `<leader>dP` | n | 暂停调试 | `<Lua>` |
+| `<leader>da` | n | 带参数运行 | `<Lua>` |
+| `<leader>db` | n | 切换断点 | `<Lua>` |
+| `<leader>dc` | n | 运行 / 继续 | `<Lua>` |
+| `<leader>de` | n | 求值 | `<Lua>` |
+| `<leader>de` | x | 求值 | `<Lua>` |
+| `<leader>dg` | n | 跳到指定行（不执行） | `<Lua>` |
+| `<leader>di` | n | 单步进入 | `<Lua>` |
+| `<leader>dj` | n | 向下 | `<Lua>` |
+| `<leader>dk` | n | 向上 | `<Lua>` |
+| `<leader>dl` | n | 重新运行上次调试 | `<Lua>` |
+| `<leader>do` | n | 单步跳出 | `<Lua>` |
+| `<leader>dph` | n | 开关性能高亮 | `<Lua>` |
+| `<leader>dpp` | n | 开关性能分析 | `<Lua>` |
+| `<leader>dps` | n | 性能分析草稿缓冲区 | `<Lua>` |
+| `<leader>dr` | n | 开关调试 REPL | `<Lua>` |
+| `<leader>ds` | n | 会话 | `<Lua>` |
+| `<leader>dt` | n | 终止调试 | `<Lua>` |
+| `<leader>du` | n | 调试界面 | `<Lua>` |
+| `<leader>dw` | n | 组件 | `<Lua>` |
+| `<leader>e` | n | 文件浏览器（项目根目录） | ` fe` |
+| `<leader>fB` | n | 全部缓冲区 | `<Lua>` |
+| `<leader>fE` | n | 文件浏览器（当前目录） | `<Lua>` |
+| `<leader>fF` | n | 查找文件（当前目录） | `<Lua>` |
+| `<leader>fR` | n | 最近文件（当前目录） | `<Lua>` |
+| `<leader>fT` | n | 终端（当前目录） | `<Lua>` |
+| `<leader>fb` | n | 缓冲区列表 | `<Lua>` |
+| `<leader>fc` | n | 查找配置文件 | `<Lua>` |
+| `<leader>fe` | n | 文件浏览器（项目根目录） | `<Lua>` |
+| `<leader>ff` | n | 查找文件（项目根） | `<Lua>` |
+| `<leader>fg` | n | 查找文件（git 文件） | `<Lua>` |
+| `<leader>fn` | n | 新建文件 | `<Cmd>enew<CR>` |
+| `<leader>fp` | n | 项目历史 | `<Lua>` |
+| `<leader>fr` | n | 最近文件 | `<Lua>` |
+| `<leader>ft` | n | 终端（项目根） | `<Lua>` |
+| `<leader>gB` | n | 打开 Git 链接 | `<Lua>` |
+| `<leader>gB` | x | 打开 Git 链接 | `<Lua>` |
+| `<leader>gD` | n | Git 差异（与远端） | `<Lua>` |
+| `<leader>gI` | n | GitHub 议题（全部） | `<Lua>` |
+| `<leader>gL` | n | Git 日志（当前目录） | `<Lua>` |
+| `<leader>gP` | n | GitHub 拉取请求（全部） | `<Lua>` |
 | `<leader>gS` | n | Git Stash | `<Lua>` |
-| `<leader>gY` | n | Git Browse (copy) | `<Lua>` |
-| `<leader>gY` | x | Git Browse (copy) | `<Lua>` |
-| `<leader>gb` | n | Git Blame Line | `<Lua>` |
-| `<leader>gd` | n | Git Diff (hunks) | `<Lua>` |
-| `<leader>gf` | n | Git Current File History | `<Lua>` |
-| `<leader>gi` | n | GitHub Issues (open) | `<Lua>` |
-| `<leader>gl` | n | Git Log | `<Lua>` |
-| `<leader>gp` | n | GitHub Pull Requests (open) | `<Lua>` |
-| `<leader>gs` | n | Git Status | `<Lua>` |
-| `<leader>l` | n | Lazy | `<Cmd>Lazy<CR>` |
-| `<leader>n` | n | Notification History | `<Lua>` |
-| `<leader>qS` | n | Select Session | `<Lua>` |
-| `<leader>qd` | n | Don't Save Current Session | `<Lua>` |
-| `<leader>ql` | n | Restore Last Session | `<Lua>` |
-| `<leader>qq` | n | Quit All | `<Cmd>qa<CR>` |
-| `<leader>qs` | n | Restore Session | `<Lua>` |
-| `<leader>s"` | n | Registers | `<Lua>` |
-| `<leader>s/` | n | Search History | `<Lua>` |
-| `<leader>sB` | n | Grep Open Buffers | `<Lua>` |
-| `<leader>sC` | n | Commands | `<Lua>` |
-| `<leader>sD` | n | Buffer Diagnostics | `<Lua>` |
-| `<leader>sG` | n | Grep (cwd) | `<Lua>` |
-| `<leader>sH` | n | Highlights | `<Lua>` |
-| `<leader>sM` | n | Man Pages | `<Lua>` |
-| `<leader>sR` | n | Resume | `<Lua>` |
-| `<leader>sT` | n | Todo/Fix/Fixme | `<Lua>` |
-| `<leader>sW` | n | Visual selection or word (cwd) | `<Lua>` |
-| `<leader>sW` | x | Visual selection or word (cwd) | `<Lua>` |
-| `<leader>sa` | n | Autocmds | `<Lua>` |
-| `<leader>sb` | n | Buffer Lines | `<Lua>` |
-| `<leader>sc` | n | Command History | `<Lua>` |
-| `<leader>sd` | n | Diagnostics | `<Lua>` |
-| `<leader>sg` | n | Grep (Root Dir) | `<Lua>` |
-| `<leader>sh` | n | Help Pages | `<Lua>` |
-| `<leader>si` | n | Icons | `<Lua>` |
-| `<leader>sj` | n | Jumps | `<Lua>` |
-| `<leader>sk` | n | Keymaps | `<Lua>` |
-| `<leader>sl` | n | Location List | `<Lua>` |
-| `<leader>sm` | n | Marks | `<Lua>` |
+| `<leader>gY` | n | 复制 Git 链接 | `<Lua>` |
+| `<leader>gY` | x | 复制 Git 链接 | `<Lua>` |
+| `<leader>gb` | n | 行级 Git Blame | `<Lua>` |
+| `<leader>gd` | n | Git 差异（代码块） | `<Lua>` |
+| `<leader>gf` | n | 当前文件 Git 历史 | `<Lua>` |
+| `<leader>gi` | n | GitHub 议题（打开中） | `<Lua>` |
+| `<leader>gl` | n | Git 日志 | `<Lua>` |
+| `<leader>gp` | n | GitHub 拉取请求（打开中） | `<Lua>` |
+| `<leader>gs` | n | Git 状态 | `<Lua>` |
+| `<leader>l` | n | Lazy（插件管理） | `<Cmd>Lazy<CR>` |
+| `<leader>n` | n | 通知历史 | `<Lua>` |
+| `<leader>qS` | n | 选择会话 | `<Lua>` |
+| `<leader>qd` | n | 不保存当前会话 | `<Lua>` |
+| `<leader>ql` | n | 恢复上次会话 | `<Lua>` |
+| `<leader>qq` | n | 全部退出 | `<Cmd>qa<CR>` |
+| `<leader>qs` | n | 恢复会话 | `<Lua>` |
+| `<leader>s"` | n | 寄存器列表 | `<Lua>` |
+| `<leader>s/` | n | 搜索历史 | `<Lua>` |
+| `<leader>sB` | n | 在打开的缓冲区中搜索 | `<Lua>` |
+| `<leader>sC` | n | 命令列表 | `<Lua>` |
+| `<leader>sD` | n | 缓冲区诊断 | `<Lua>` |
+| `<leader>sG` | n | 全文搜索（当前目录） | `<Lua>` |
+| `<leader>sH` | n | 高亮组列表 | `<Lua>` |
+| `<leader>sM` | n | man 手册 | `<Lua>` |
+| `<leader>sR` | n | 继续调试 | `<Lua>` |
+| `<leader>sT` | n | TODO/FIX/FIXME 列表 | `<Lua>` |
+| `<leader>sW` | n | 选区或光标下单词（当前目录） | `<Lua>` |
+| `<leader>sW` | x | 选区或光标下单词（当前目录） | `<Lua>` |
+| `<leader>sa` | n | 自动命令 | `<Lua>` |
+| `<leader>sb` | n | 缓冲区内容搜索 | `<Lua>` |
+| `<leader>sc` | n | 命令历史 | `<Lua>` |
+| `<leader>sd` | n | 诊断列表 | `<Lua>` |
+| `<leader>sg` | n | 全文搜索（项目根） | `<Lua>` |
+| `<leader>sh` | n | 帮助页 | `<Lua>` |
+| `<leader>si` | n | 图标 | `<Lua>` |
+| `<leader>sj` | n | 跳转列表 | `<Lua>` |
+| `<leader>sk` | n | 键位列表 | `<Lua>` |
+| `<leader>sl` | n | 位置列表 | `<Lua>` |
+| `<leader>sm` | n | 标记列表 | `<Lua>` |
 | `<leader>sn` | n | +noice | `` |
-| `<leader>sna` | n | Noice All | `<Lua>` |
-| `<leader>snd` | n | Dismiss All | `<Lua>` |
-| `<leader>snh` | n | Noice History | `<Lua>` |
-| `<leader>snl` | n | Noice Last Message | `<Lua>` |
-| `<leader>snt` | n | Noice Picker (Telescope/FzfLua) | `<Lua>` |
-| `<leader>sp` | n | Search for Plugin Spec | `<Lua>` |
-| `<leader>sq` | n | Quickfix List | `<Lua>` |
-| `<leader>sr` | n | Search and Replace | `<Lua>` |
-| `<leader>sr` | x | Search and Replace | `<Lua>` |
-| `<leader>st` | n | Todo | `<Lua>` |
-| `<leader>su` | n | Undotree | `<Lua>` |
-| `<leader>sw` | n | Visual selection or word (Root Dir) | `<Lua>` |
-| `<leader>sw` | x | Visual selection or word (Root Dir) | `<Lua>` |
-| `<leader>uA` | n | Toggle Tabline | `<Lua>` |
-| `<leader>uC` | n | Colorschemes | `<Lua>` |
-| `<leader>uD` | n | Toggle Dimming | `<Lua>` |
-| `<leader>uF` | n | Toggle Auto Format (Buffer) | `<Lua>` |
-| `<leader>uG` | n | Toggle Git Signs | `<Lua>` |
-| `<leader>uI` | n | Inspect Tree | `<Lua>` |
-| `<leader>uL` | n | Toggle Relative Number | `<Lua>` |
-| `<leader>uS` | n | Toggle Smooth Scroll | `<Lua>` |
-| `<leader>uT` | n | Toggle Treesitter Highlight | `<Lua>` |
-| `<leader>uZ` | n | Toggle Zoom Mode | `<Lua>` |
-| `<leader>ua` | n | Toggle Mini Animate | `<Lua>` |
-| `<leader>ub` | n | Toggle Dark Background | `<Lua>` |
-| `<leader>uc` | n | Toggle Conceal Level | `<Lua>` |
-| `<leader>ud` | n | Toggle Diagnostics | `<Lua>` |
-| `<leader>uf` | n | Toggle Auto Format (Global) | `<Lua>` |
-| `<leader>ug` | n | Toggle Indent Guides | `<Lua>` |
-| `<leader>uh` | n | Toggle Inlay Hints | `<Lua>` |
-| `<leader>ui` | n | Inspect Pos | `<Lua>` |
-| `<leader>ul` | n | Toggle Line Numbers | `<Lua>` |
-| `<leader>un` | n | Dismiss All Notifications | `<Lua>` |
-| `<leader>up` | n | Toggle Mini Pairs | `<Lua>` |
-| `<leader>ur` | n | Redraw / Clear hlsearch / Diff Update | `<Cmd>nohlsearch\|diffupdate\|normal! <C-L><CR>` |
-| `<leader>us` | n | Toggle Spelling | `<Lua>` |
-| `<leader>ut` | n | Toggle Treesitter Context | `<Lua>` |
-| `<leader>uw` | n | Toggle Wrap | `<Lua>` |
-| `<leader>uz` | n | Toggle Zen Mode | `<Lua>` |
-| `<leader>wd` | n | Delete Window | `<C-W>c` |
-| `<leader>wm` | n | Toggle Zoom Mode | `<Lua>` |
-| `<leader>xL` | n | Location List (Trouble) | `<Cmd>Trouble loclist toggle<CR>` |
-| `<leader>xQ` | n | Quickfix List (Trouble) | `<Cmd>Trouble qflist toggle<CR>` |
-| `<leader>xT` | n | Todo/Fix/Fixme (Trouble) | `<Cmd>Trouble todo toggle filter = {tag = {TODO,FIX,FIXME}}<CR>` |
-| `<leader>xX` | n | Buffer Diagnostics (Trouble) | `<Cmd>Trouble diagnostics toggle filter.buf=0<CR>` |
-| `<leader>xl` | n | Location List | `<Lua>` |
-| `<leader>xq` | n | Quickfix List | `<Lua>` |
-| `<leader>xt` | n | Todo (Trouble) | `<Cmd>Trouble todo toggle<CR>` |
-| `<leader>xx` | n | Diagnostics (Trouble) | `<Cmd>Trouble diagnostics toggle<CR>` |
-| `<leader>\|` | n | Split Window Right | `<C-W>v` |
-| `"` | c | Closeopen action for '""' pair | `v:lua.MiniPairs.closeopen('""', "^[^\\]")` |
-| `"` | i | Closeopen action for '""' pair | `v:lua.MiniPairs.closeopen('""', "^[^\\]")` |
-| `#` | x | :help v_#-default | `<Lua>` |
-| `%` | n |  | `<Plug>(MatchitNormalForward)` |
-| `%` | o |  | `<Plug>(MatchitOperationForward)` |
-| `%` | x |  | `<Plug>(MatchitVisualForward)` |
-| `&` | n | :help &-default | `:&&<CR>` |
-| `'` | c | Closeopen action for "''" pair | `v:lua.MiniPairs.closeopen("''", "^[^%a\\]")` |
-| `'` | i | Closeopen action for "''" pair | `v:lua.MiniPairs.closeopen("''", "^[^%a\\]")` |
-| `(` | c | Open action for "()" pair | `v:lua.MiniPairs.open("()", "^[^\\]")` |
-| `(` | i | Open action for "()" pair | `v:lua.MiniPairs.open("()", "^[^\\]")` |
-| `)` | c | Close action for "()" pair | `v:lua.MiniPairs.close("()", "^[^\\]")` |
-| `)` | i | Close action for "()" pair | `v:lua.MiniPairs.close("()", "^[^\\]")` |
-| `*` | x | :help v_star-default | `<Lua>` |
-| `,` | i |  | `,<C-G>u` |
-| `,` | n |  | `<Lua>` |
-| `,` | o |  | `<Lua>` |
-| `,` | x |  | `<Lua>` |
-| `.` | i |  | `.<C-G>u` |
-| `;` | i |  | `;<C-G>u` |
-| `;` | n |  | `<Lua>` |
-| `;` | o |  | `<Lua>` |
-| `;` | x |  | `<Lua>` |
-| `<BS>` | c | MiniPairs <BS> | `v:lua.MiniPairs.bs()` |
-| `<BS>` | i | MiniPairs <BS> | `v:lua.MiniPairs.bs()` |
-| `<C-/>` | n | Terminal (Root Dir) | `<Lua>` |
-| `<C-/>` | t | Terminal (Root Dir) | `<Lua>` |
-| `<C-B>` | i | Scroll Backward | `<Lua>` |
-| `<C-B>` | n | Scroll Backward | `<Lua>` |
-| `<C-B>` | s | Scroll Backward | `<Lua>` |
-| `<C-Down>` | n | Decrease Window Height | `<Cmd>resize -2<CR>` |
-| `<C-F>` | i | Scroll Forward | `<Lua>` |
-| `<C-F>` | n | Scroll Forward | `<Lua>` |
-| `<C-F>` | s | Scroll Forward | `<Lua>` |
-| `<C-H>` | n | Go to Left Window | `<C-W>h` |
-| `<C-J>` | n | Go to Lower Window | `<C-W>j` |
-| `<C-K>` | n | Go to Upper Window | `<C-W>k` |
-| `<C-L>` | n | Go to Right Window | `<C-W>l` |
-| `<C-Left>` | n | Decrease Window Width | `<Cmd>vertical resize -2<CR>` |
-| `<C-Right>` | n | Increase Window Width | `<Cmd>vertical resize +2<CR>` |
-| `<C-S>` | c | Toggle Flash Search | `<Lua>` |
-| `<C-S>` | i | Save File | `<Cmd>w<CR><Esc>` |
-| `<C-S>` | n | Save File | `<Cmd>w<CR><Esc>` |
-| `<C-S>` | s | Save File | `<Cmd>w<CR><Esc>` |
-| `<C-S>` | x | Save File | `<Cmd>w<CR><Esc>` |
-| `<C-Space>` | n | Treesitter Incremental Selection | `<Lua>` |
-| `<C-Space>` | o | Treesitter Incremental Selection | `<Lua>` |
-| `<C-Space>` | x | Treesitter Incremental Selection | `<Lua>` |
-| `<C-U>` | i | :help i_CTRL-U-default | `<C-G>u<C-U>` |
-| `<C-Up>` | n | Increase Window Height | `<Cmd>resize +2<CR>` |
-| `<C-W>` | i | :help i_CTRL-W-default | `<C-G>u<C-W>` |
-| `<C-W> ` | n | Window Hydra Mode (which-key) | `<Lua>` |
-| `<C-W><C-D>` | n | Show diagnostics under the cursor | `<C-W>d` |
-| `<C-W>d` | n | Show diagnostics under the cursor | `<Lua>` |
+| `<leader>sna` | n | Noice 全部消息 | `<Lua>` |
+| `<leader>snd` | n | 全部消除 | `<Lua>` |
+| `<leader>snh` | n | Noice 历史 | `<Lua>` |
+| `<leader>snl` | n | Noice 最后一条消息 | `<Lua>` |
+| `<leader>snt` | n | Noice 消息选择器 | `<Lua>` |
+| `<leader>sp` | n | 搜索插件配置 | `<Lua>` |
+| `<leader>sq` | n | 快速修复列表 | `<Lua>` |
+| `<leader>sr` | n | 搜索与替换（grug-far） | `<Lua>` |
+| `<leader>sr` | x | 搜索与替换（grug-far） | `<Lua>` |
+| `<leader>st` | n | TODO 列表 | `<Lua>` |
+| `<leader>su` | n | 撤销树 | `<Lua>` |
+| `<leader>sw` | n | 选区或光标下单词（项目根） | `<Lua>` |
+| `<leader>sw` | x | 选区或光标下单词（项目根） | `<Lua>` |
+| `<leader>uA` | n | 开关标签栏 | `<Lua>` |
+| `<leader>uC` | n | 配色方案 | `<Lua>` |
+| `<leader>uD` | n | 开关聚焦变暗 | `<Lua>` |
+| `<leader>uF` | n | 开关自动格式化（缓冲区） | `<Lua>` |
+| `<leader>uG` | n | 开关 Git 标记 | `<Lua>` |
+| `<leader>uI` | n | 查看语法树 | `<Lua>` |
+| `<leader>uL` | n | 开关相对行号 | `<Lua>` |
+| `<leader>uS` | n | 开关平滑滚动 | `<Lua>` |
+| `<leader>uT` | n | 开关 treesitter 高亮 | `<Lua>` |
+| `<leader>uZ` | n | 开关窗口放大 | `<Lua>` |
+| `<leader>ua` | n | 开关动画（mini.animate） | `<Lua>` |
+| `<leader>ub` | n | 切换深色背景 | `<Lua>` |
+| `<leader>uc` | n | 切换 conceal 级别 | `<Lua>` |
+| `<leader>ud` | n | 开关诊断 | `<Lua>` |
+| `<leader>uf` | n | 开关自动格式化（全局） | `<Lua>` |
+| `<leader>ug` | n | 开关缩进线 | `<Lua>` |
+| `<leader>uh` | n | 开关内联提示 | `<Lua>` |
+| `<leader>ui` | n | 查看光标位置信息 | `<Lua>` |
+| `<leader>ul` | n | 开关行号 | `<Lua>` |
+| `<leader>un` | n | 清除全部通知 | `<Lua>` |
+| `<leader>up` | n | 开关自动括号 | `<Lua>` |
+| `<leader>ur` | n | 重绘 / 清除搜索高亮 / 更新 diff | `<Cmd>nohlsearch\|diffupdate\|normal! <C-L><CR>` |
+| `<leader>us` | n | 开关拼写检查 | `<Lua>` |
+| `<leader>ut` | n | 开关顶部上下文 | `<Lua>` |
+| `<leader>uw` | n | 开关自动换行 | `<Lua>` |
+| `<leader>uz` | n | 开关专注模式 | `<Lua>` |
+| `<leader>wd` | n | 删除窗口 | `<C-W>c` |
+| `<leader>wm` | n | 开关窗口放大 | `<Lua>` |
+| `<leader>xL` | n | 位置列表（Trouble） | `<Cmd>Trouble loclist toggle<CR>` |
+| `<leader>xQ` | n | 快速修复列表（Trouble） | `<Cmd>Trouble qflist toggle<CR>` |
+| `<leader>xT` | n | TODO/FIX/FIXME 列表（Trouble） | `<Cmd>Trouble todo toggle filter = {tag = {TODO,FIX,FIXME}}<CR>` |
+| `<leader>xX` | n | 缓冲区诊断（Trouble） | `<Cmd>Trouble diagnostics toggle filter.buf=0<CR>` |
+| `<leader>xl` | n | 位置列表 | `<Lua>` |
+| `<leader>xq` | n | 快速修复列表 | `<Lua>` |
+| `<leader>xt` | n | TODO 列表（Trouble） | `<Cmd>Trouble todo toggle<CR>` |
+| `<leader>xx` | n | 诊断列表（Trouble） | `<Cmd>Trouble diagnostics toggle<CR>` |
+| `<leader>\|` | n | 在右侧分屏 | `<C-W>v` |
+| `"` | c | 对 '""' 的闭合/打开操作 | `v:lua.MiniPairs.closeopen('""', "^[^\\]")` |
+| `"` | i | 对 '""' 的闭合/打开操作 | `v:lua.MiniPairs.closeopen('""', "^[^\\]")` |
+| `#` | x | 原生默认：反向搜索选中文本（help v_#） | `<Lua>` |
+| `%` | n | 跳到匹配的括号 | `<Plug>(MatchitNormalForward)` |
+| `%` | o | 跳到匹配的括号 | `<Plug>(MatchitOperationForward)` |
+| `%` | x | 跳到匹配的括号 | `<Plug>(MatchitVisualForward)` |
+| `&` | n | 原生默认：重复上次 :s（help &-default） | `:&&<CR>` |
+| `'` | c | 对 "''" 的闭合/打开操作 | `v:lua.MiniPairs.closeopen("''", "^[^%a\\]")` |
+| `'` | i | 对 "''" 的闭合/打开操作 | `v:lua.MiniPairs.closeopen("''", "^[^%a\\]")` |
+| `(` | c | 对 "()" 的打开操作 | `v:lua.MiniPairs.open("()", "^[^\\]")` |
+| `(` | i | 对 "()" 的打开操作 | `v:lua.MiniPairs.open("()", "^[^\\]")` |
+| `)` | c | 对 "()" 的闭合操作 | `v:lua.MiniPairs.close("()", "^[^\\]")` |
+| `)` | i | 对 "()" 的闭合操作 | `v:lua.MiniPairs.close("()", "^[^\\]")` |
+| `*` | x | 原生默认：搜索选中文本（help v_*） | `<Lua>` |
+| `,` | i | 插入撤销断点 | `,<C-G>u` |
+| `,` | n | Flash 字符跳转（重复，反向） | `<Lua>` |
+| `,` | o | Flash 字符跳转（重复，反向） | `<Lua>` |
+| `,` | x | Flash 字符跳转（重复，反向） | `<Lua>` |
+| `.` | i | 插入撤销断点 | `.<C-G>u` |
+| `;` | i | 插入撤销断点 | `;<C-G>u` |
+| `;` | n | Flash 字符跳转（重复） | `<Lua>` |
+| `;` | o | Flash 字符跳转（重复） | `<Lua>` |
+| `;` | x | Flash 字符跳转（重复） | `<Lua>` |
+| `<BS>` | c | MiniPairs 退格 | `v:lua.MiniPairs.bs()` |
+| `<BS>` | i | MiniPairs 退格 | `v:lua.MiniPairs.bs()` |
+| `<C-/>` | n | 终端（项目根） | `<Lua>` |
+| `<C-/>` | t | 终端（项目根） | `<Lua>` |
+| `<C-B>` | i | 向后滚动 | `<Lua>` |
+| `<C-B>` | n | 向后滚动 | `<Lua>` |
+| `<C-B>` | s | 向后滚动 | `<Lua>` |
+| `<C-Down>` | n | 减小窗口高度 | `<Cmd>resize -2<CR>` |
+| `<C-F>` | i | 向前滚动 | `<Lua>` |
+| `<C-F>` | n | 向前滚动 | `<Lua>` |
+| `<C-F>` | s | 向前滚动 | `<Lua>` |
+| `<C-H>` | n | 跳到左侧窗口 | `<C-W>h` |
+| `<C-J>` | n | 跳到下方窗口 | `<C-W>j` |
+| `<C-K>` | n | 跳到上方窗口 | `<C-W>k` |
+| `<C-L>` | n | 跳到右侧窗口 | `<C-W>l` |
+| `<C-Left>` | n | 减小窗口宽度 | `<Cmd>vertical resize -2<CR>` |
+| `<C-Right>` | n | 增加窗口宽度 | `<Cmd>vertical resize +2<CR>` |
+| `<C-S>` | c | 开关 Flash 搜索 | `<Lua>` |
+| `<C-S>` | i | 保存文件 | `<Cmd>w<CR><Esc>` |
+| `<C-S>` | n | 保存文件 | `<Cmd>w<CR><Esc>` |
+| `<C-S>` | s | 保存文件 | `<Cmd>w<CR><Esc>` |
+| `<C-S>` | x | 保存文件 | `<Cmd>w<CR><Esc>` |
+| `<C-Space>` | n | treesitter 增量选择 | `<Lua>` |
+| `<C-Space>` | o | treesitter 增量选择 | `<Lua>` |
+| `<C-Space>` | x | treesitter 增量选择 | `<Lua>` |
+| `<C-U>` | i | 原生默认：删到行首（help i_CTRL-U） | `<C-G>u<C-U>` |
+| `<C-Up>` | n | 增加窗口高度 | `<Cmd>resize +2<CR>` |
+| `<C-W>` | i | 原生默认：删词（help i_CTRL-W） | `<C-G>u<C-W>` |
+| `<C-W> ` | n | 窗口操作模式（which-key） | `<Lua>` |
+| `<C-W><C-D>` | n | 显示光标下的诊断 | `<C-W>d` |
+| `<C-W>d` | n | 显示光标下的诊断 | `<Lua>` |
 | `<C-_>` | n | which_key_ignore | `<Lua>` |
 | `<C-_>` | t | which_key_ignore | `<Lua>` |
-| `<CR>` | i | MiniPairs <CR> | `v:lua.MiniPairs.cr()` |
-| `<Down>` | n | Down | `v:count == 0 ? 'gj' : 'j'` |
-| `<Down>` | x | Down | `v:count == 0 ? 'gj' : 'j'` |
-| `<Esc>` | i | Escape and Clear hlsearch | `<Lua>` |
-| `<Esc>` | n | Escape and Clear hlsearch | `<Lua>` |
-| `<Esc>` | s | Escape and Clear hlsearch | `<Lua>` |
-| `<M-j>` | i | Move Down | `<Esc><Cmd>m .+1<CR>==gi` |
-| `<M-j>` | n | Move Down | `<Cmd>execute 'move .+' . v:count1<CR>==` |
-| `<M-j>` | s | Move Down | `:<C-U>execute "'<lt>,'>move '>+" . v:count1<CR>gv=gv` |
-| `<M-j>` | x | Move Down | `:<C-U>execute "'<lt>,'>move '>+" . v:count1<CR>gv=gv` |
-| `<M-k>` | i | Move Up | `<Esc><Cmd>m .-2<CR>==gi` |
-| `<M-k>` | n | Move Up | `<Cmd>execute 'move .-' . (v:count1 + 1)<CR>==` |
-| `<M-k>` | s | Move Up | `:<C-U>execute "'<lt>,'>move '<lt>-" . (v:count1 + 1)<CR>gv=gv` |
-| `<M-k>` | x | Move Up | `:<C-U>execute "'<lt>,'>move '<lt>-" . (v:count1 + 1)<CR>gv=gv` |
-| `<Plug>(MatchitNormalBackward)` | n |  | `:<C-U>call matchit#Match_wrapper('',0,'n')<CR>` |
-| `<Plug>(MatchitNormalForward)` | n |  | `:<C-U>call matchit#Match_wrapper('',1,'n')<CR>` |
-| `<Plug>(MatchitNormalMultiBackward)` | n |  | `:<C-U>call matchit#MultiMatch("bW", "n")<CR>` |
-| `<Plug>(MatchitNormalMultiForward)` | n |  | `:<C-U>call matchit#MultiMatch("W",  "n")<CR>` |
-| `<Plug>(MatchitOperationBackward)` | o |  | `:<C-U>call matchit#Match_wrapper('',0,'o')<CR>` |
-| `<Plug>(MatchitOperationForward)` | o |  | `:<C-U>call matchit#Match_wrapper('',1,'o')<CR>` |
-| `<Plug>(MatchitOperationMultiBackward)` | o |  | `:<C-U>call matchit#MultiMatch("bW", "o")<CR>` |
-| `<Plug>(MatchitOperationMultiForward)` | o |  | `:<C-U>call matchit#MultiMatch("W",  "o")<CR>` |
-| `<Plug>(MatchitVisualBackward)` | x |  | `:<C-U>call matchit#Match_wrapper('',0,'v')<CR>m'gv``` |
-| `<Plug>(MatchitVisualForward)` | x |  | `:<C-U>call matchit#Match_wrapper('',1,'v')<CR>:if col("''") != col("$") \| exe ":normal! m'" \| endif<CR>gv``` |
-| `<Plug>(MatchitVisualMultiBackward)` | x |  | `:<C-U>call matchit#MultiMatch("bW", "n")<CR>m'gv``` |
-| `<Plug>(MatchitVisualMultiForward)` | x |  | `:<C-U>call matchit#MultiMatch("W",  "n")<CR>m'gv``` |
-| `<Plug>(MatchitVisualTextObject)` | x |  | `<Plug>(MatchitVisualMultiBackward)o<Plug>(MatchitVisualMultiForward)` |
-| `<S-CR>` | c | Redirect Cmdline | `<Lua>` |
-| `<S-Tab>` | i | vim.snippet.jump if active, otherwise <S-Tab> | `<Lua>` |
-| `<S-Tab>` | s | vim.snippet.jump if active, otherwise <S-Tab> | `<Lua>` |
-| `<ScrollWheelDown>` | i |  | `<Lua>` |
-| `<ScrollWheelDown>` | n |  | `<Lua>` |
-| `<ScrollWheelDown>` | o |  | `<Lua>` |
-| `<ScrollWheelDown>` | s |  | `<Lua>` |
-| `<ScrollWheelDown>` | x |  | `<Lua>` |
-| `<ScrollWheelUp>` | i |  | `<Lua>` |
-| `<ScrollWheelUp>` | n |  | `<Lua>` |
-| `<ScrollWheelUp>` | o |  | `<Lua>` |
-| `<ScrollWheelUp>` | s |  | `<Lua>` |
-| `<ScrollWheelUp>` | x |  | `<Lua>` |
-| `<Tab>` | i | vim.snippet.jump if active, otherwise <Tab> | `<Lua>` |
-| `<Tab>` | s | vim.snippet.jump if active, otherwise <Tab> | `<Lua>` |
-| `<Up>` | n | Up | `v:count == 0 ? 'gk' : 'k'` |
-| `<Up>` | x | Up | `v:count == 0 ? 'gk' : 'k'` |
-| `<lt>` | x |  | `<lt>gv` |
-| `>` | x |  | `>gv` |
-| `@` | x | :help v_@-default | `mode() ==# 'V' ? ':normal! @'.getcharstr().'<CR>' : '@'` |
-| `F` | n |  | `<Lua>` |
-| `F` | o |  | `<Lua>` |
-| `F` | x |  | `<Lua>` |
-| `H` | n | Prev Buffer | `<Cmd>BufferLineCyclePrev<CR>` |
-| `L` | n | Next Buffer | `<Cmd>BufferLineCycleNext<CR>` |
-| `N` | n | Prev Search Result | `'nN'[v:searchforward].'zv'` |
-| `N` | o | Prev Search Result | `'nN'[v:searchforward]` |
-| `N` | x | Prev Search Result | `'nN'[v:searchforward]` |
-| `Q` | x | :help v_Q-default | `mode() ==# 'V' ? ':normal! @<C-R>=reg_recorded()<CR><CR>' : 'Q'` |
-| `R` | o | Treesitter Search | `<Lua>` |
-| `R` | x | Treesitter Search | `<Lua>` |
-| `S` | n | Flash Treesitter | `<Lua>` |
-| `S` | o | Flash Treesitter | `<Lua>` |
-| `S` | x | Flash Treesitter | `<Lua>` |
-| `T` | n |  | `<Lua>` |
-| `T` | o |  | `<Lua>` |
-| `T` | x |  | `<Lua>` |
-| `Y` | n | :help Y-default | `y$` |
-| `[` | c | Open action for "[]" pair | `v:lua.MiniPairs.open("[]", "^[^\\]")` |
-| `[` | i | Open action for "[]" pair | `v:lua.MiniPairs.open("[]", "^[^\\]")` |
-| `[ ` | n | Add empty line above cursor | `<Lua>` |
-| `[%` | n |  | `<Plug>(MatchitNormalMultiBackward)` |
-| `[%` | o |  | `<Plug>(MatchitOperationMultiBackward)` |
-| `[%` | x |  | `<Plug>(MatchitVisualMultiBackward)` |
+| `<CR>` | i | MiniPairs 回车 | `v:lua.MiniPairs.cr()` |
+| `<Down>` | n | 向下 | `v:count == 0 ? 'gj' : 'j'` |
+| `<Down>` | x | 向下 | `v:count == 0 ? 'gj' : 'j'` |
+| `<Esc>` | i | Esc 并清除搜索高亮 | `<Lua>` |
+| `<Esc>` | n | Esc 并清除搜索高亮 | `<Lua>` |
+| `<Esc>` | s | Esc 并清除搜索高亮 | `<Lua>` |
+| `<M-j>` | i | 下移 | `<Esc><Cmd>m .+1<CR>==gi` |
+| `<M-j>` | n | 下移 | `<Cmd>execute 'move .+' . v:count1<CR>==` |
+| `<M-j>` | s | 下移 | `:<C-U>execute "'<lt>,'>move '>+" . v:count1<CR>gv=gv` |
+| `<M-j>` | x | 下移 | `:<C-U>execute "'<lt>,'>move '>+" . v:count1<CR>gv=gv` |
+| `<M-k>` | i | 上移 | `<Esc><Cmd>m .-2<CR>==gi` |
+| `<M-k>` | n | 上移 | `<Cmd>execute 'move .-' . (v:count1 + 1)<CR>==` |
+| `<M-k>` | s | 上移 | `:<C-U>execute "'<lt>,'>move '<lt>-" . (v:count1 + 1)<CR>gv=gv` |
+| `<M-k>` | x | 上移 | `:<C-U>execute "'<lt>,'>move '<lt>-" . (v:count1 + 1)<CR>gv=gv` |
+| `<Plug>(MatchitNormalBackward)` | n | matchit 内部入口 | `:<C-U>call matchit#Match_wrapper('',0,'n')<CR>` |
+| `<Plug>(MatchitNormalForward)` | n | matchit 内部入口 | `:<C-U>call matchit#Match_wrapper('',1,'n')<CR>` |
+| `<Plug>(MatchitNormalMultiBackward)` | n | matchit 内部入口 | `:<C-U>call matchit#MultiMatch("bW", "n")<CR>` |
+| `<Plug>(MatchitNormalMultiForward)` | n | matchit 内部入口 | `:<C-U>call matchit#MultiMatch("W",  "n")<CR>` |
+| `<Plug>(MatchitOperationBackward)` | o | matchit 内部入口 | `:<C-U>call matchit#Match_wrapper('',0,'o')<CR>` |
+| `<Plug>(MatchitOperationForward)` | o | matchit 内部入口 | `:<C-U>call matchit#Match_wrapper('',1,'o')<CR>` |
+| `<Plug>(MatchitOperationMultiBackward)` | o | matchit 内部入口 | `:<C-U>call matchit#MultiMatch("bW", "o")<CR>` |
+| `<Plug>(MatchitOperationMultiForward)` | o | matchit 内部入口 | `:<C-U>call matchit#MultiMatch("W",  "o")<CR>` |
+| `<Plug>(MatchitVisualBackward)` | x | matchit 内部入口 | `:<C-U>call matchit#Match_wrapper('',0,'v')<CR>m'gv``` |
+| `<Plug>(MatchitVisualForward)` | x | matchit 内部入口 | `:<C-U>call matchit#Match_wrapper('',1,'v')<CR>:if col("''") != col("$") \| exe ":normal! m'" \| endif<CR>gv``` |
+| `<Plug>(MatchitVisualMultiBackward)` | x | matchit 内部入口 | `:<C-U>call matchit#MultiMatch("bW", "n")<CR>m'gv``` |
+| `<Plug>(MatchitVisualMultiForward)` | x | matchit 内部入口 | `:<C-U>call matchit#MultiMatch("W",  "n")<CR>m'gv``` |
+| `<Plug>(MatchitVisualTextObject)` | x | matchit 内部入口 | `<Plug>(MatchitVisualMultiBackward)o<Plug>(MatchitVisualMultiForward)` |
+| `<S-CR>` | c | 命令行输出重定向 | `<Lua>` |
+| `<S-Tab>` | i | 有 snippet 时跳转，否则 <S-Tab> | `<Lua>` |
+| `<S-Tab>` | s | 有 snippet 时跳转，否则 <S-Tab> | `<Lua>` |
+| `<ScrollWheelDown>` | i | 鼠标滚轮向下 | `<Lua>` |
+| `<ScrollWheelDown>` | n | 鼠标滚轮向下 | `<Lua>` |
+| `<ScrollWheelDown>` | o | 鼠标滚轮向下 | `<Lua>` |
+| `<ScrollWheelDown>` | s | 鼠标滚轮向下 | `<Lua>` |
+| `<ScrollWheelDown>` | x | 鼠标滚轮向下 | `<Lua>` |
+| `<ScrollWheelUp>` | i | 鼠标滚轮向上 | `<Lua>` |
+| `<ScrollWheelUp>` | n | 鼠标滚轮向上 | `<Lua>` |
+| `<ScrollWheelUp>` | o | 鼠标滚轮向上 | `<Lua>` |
+| `<ScrollWheelUp>` | s | 鼠标滚轮向上 | `<Lua>` |
+| `<ScrollWheelUp>` | x | 鼠标滚轮向上 | `<Lua>` |
+| `<Tab>` | i | 有 snippet 时跳转，否则 <Tab> | `<Lua>` |
+| `<Tab>` | s | 有 snippet 时跳转，否则 <Tab> | `<Lua>` |
+| `<Up>` | n | 向上 | `v:count == 0 ? 'gk' : 'k'` |
+| `<Up>` | x | 向上 | `v:count == 0 ? 'gk' : 'k'` |
+| `<lt>` | x | 缩进并保持选区 | `<lt>gv` |
+| `>` | x | 缩进并保持选区 | `>gv` |
+| `@` | x | 原生默认：对选中行执行寄存器宏（help v_@） | `mode() ==# 'V' ? ':normal! @'.getcharstr().'<CR>' : '@'` |
+| `F` | n | Flash 字符跳转（向左） | `<Lua>` |
+| `F` | o | Flash 字符跳转（向左） | `<Lua>` |
+| `F` | x | Flash 字符跳转（向左） | `<Lua>` |
+| `H` | n | 上一个缓冲区 | `<Cmd>BufferLineCyclePrev<CR>` |
+| `L` | n | 下一个缓冲区 | `<Cmd>BufferLineCycleNext<CR>` |
+| `N` | n | 上一个搜索结果 | `'nN'[v:searchforward].'zv'` |
+| `N` | o | 上一个搜索结果 | `'nN'[v:searchforward]` |
+| `N` | x | 上一个搜索结果 | `'nN'[v:searchforward]` |
+| `Q` | x | 原生默认：替换模式（help v_Q） | `mode() ==# 'V' ? ':normal! @<C-R>=reg_recorded()<CR><CR>' : 'Q'` |
+| `R` | o | treesitter 搜索 | `<Lua>` |
+| `R` | x | treesitter 搜索 | `<Lua>` |
+| `S` | n | Flash 按语法节点跳转 | `<Lua>` |
+| `S` | o | Flash 按语法节点跳转 | `<Lua>` |
+| `S` | x | Flash 按语法节点跳转 | `<Lua>` |
+| `T` | n | Flash 字符跳转（向左，停在字符前） | `<Lua>` |
+| `T` | o | Flash 字符跳转（向左，停在字符前） | `<Lua>` |
+| `T` | x | Flash 字符跳转（向左，停在字符前） | `<Lua>` |
+| `Y` | n | 原生默认：y$（help Y-default） | `y$` |
+| `[` | c | 对 "[]" 的打开操作 | `v:lua.MiniPairs.open("[]", "^[^\\]")` |
+| `[` | i | 对 "[]" 的打开操作 | `v:lua.MiniPairs.open("[]", "^[^\\]")` |
+| `[ ` | n | 光标上方插入空行 | `<Lua>` |
+| `[%` | n | 跳到不匹配的括号 | `<Plug>(MatchitNormalMultiBackward)` |
+| `[%` | o | 跳到不匹配的括号 | `<Plug>(MatchitOperationMultiBackward)` |
+| `[%` | x | 跳到不匹配的括号 | `<Plug>(MatchitVisualMultiBackward)` |
 | `[<C-L>` | n | :lpfile | `<Lua>` |
 | `[<C-Q>` | n | :cpfile | `<Lua>` |
 | `[<C-T>` | n | :ptprevious | `<Lua>` |
 | `[A` | n | :rewind | `<Lua>` |
-| `[B` | n | Move buffer prev | `<Cmd>BufferLineMovePrev<CR>` |
-| `[D` | n | Jump to the first diagnostic in the current buffer | `<Lua>` |
+| `[B` | n | 缓冲区左移 | `<Cmd>BufferLineMovePrev<CR>` |
+| `[D` | n | 跳到当前缓冲区第一个诊断 | `<Lua>` |
 | `[L` | n | :lrewind | `<Lua>` |
-| `[N` | x | Select previous sibling node | `<Lua>` |
+| `[N` | x | 选中上一个兄弟节点 | `<Lua>` |
 | `[Q` | n | :crewind | `<Lua>` |
 | `[T` | n | :trewind | `<Lua>` |
 | `[a` | n | :previous | `<Lua>` |
-| `[b` | n | Prev Buffer | `<Cmd>BufferLineCyclePrev<CR>` |
-| `[d` | n | Prev Diagnostic | `<Lua>` |
-| `[e` | n | Prev Error | `<Lua>` |
+| `[b` | n | 上一个缓冲区 | `<Cmd>BufferLineCyclePrev<CR>` |
+| `[d` | n | 上一个诊断 | `<Lua>` |
+| `[e` | n | 上一个错误 | `<Lua>` |
 | `[l` | n | :lprevious | `<Lua>` |
-| `[n` | x | Select previous node | `<Lua>` |
-| `[q` | n | Previous Trouble/Quickfix Item | `<Lua>` |
-| `[t` | n | Previous Todo Comment | `<Lua>` |
-| `[w` | n | Prev Warning | `<Lua>` |
-| `]` | c | Close action for "[]" pair | `v:lua.MiniPairs.close("[]", "^[^\\]")` |
-| `]` | i | Close action for "[]" pair | `v:lua.MiniPairs.close("[]", "^[^\\]")` |
-| `] ` | n | Add empty line below cursor | `<Lua>` |
-| `]%` | n |  | `<Plug>(MatchitNormalMultiForward)` |
-| `]%` | o |  | `<Plug>(MatchitOperationMultiForward)` |
-| `]%` | x |  | `<Plug>(MatchitVisualMultiForward)` |
+| `[n` | x | 选中上一个节点 | `<Lua>` |
+| `[q` | n | 上一个 Trouble/Quickfix 条目 | `<Lua>` |
+| `[t` | n | 上一个 TODO 注释 | `<Lua>` |
+| `[w` | n | 上一个警告 | `<Lua>` |
+| `]` | c | 对 "[]" 的闭合操作 | `v:lua.MiniPairs.close("[]", "^[^\\]")` |
+| `]` | i | 对 "[]" 的闭合操作 | `v:lua.MiniPairs.close("[]", "^[^\\]")` |
+| `] ` | n | 光标下方插入空行 | `<Lua>` |
+| `]%` | n | 跳到不匹配的括号（反向） | `<Plug>(MatchitNormalMultiForward)` |
+| `]%` | o | 跳到不匹配的括号（反向） | `<Plug>(MatchitOperationMultiForward)` |
+| `]%` | x | 跳到不匹配的括号（反向） | `<Plug>(MatchitVisualMultiForward)` |
 | `]<C-L>` | n | :lnfile | `<Lua>` |
 | `]<C-Q>` | n | :cnfile | `<Lua>` |
 | `]<C-T>` | n | :ptnext | `<Lua>` |
 | `]A` | n | :last | `<Lua>` |
-| `]B` | n | Move buffer next | `<Cmd>BufferLineMoveNext<CR>` |
-| `]D` | n | Jump to the last diagnostic in the current buffer | `<Lua>` |
+| `]B` | n | 缓冲区右移 | `<Cmd>BufferLineMoveNext<CR>` |
+| `]D` | n | 跳到当前缓冲区最后一个诊断 | `<Lua>` |
 | `]L` | n | :llast | `<Lua>` |
-| `]N` | x | Select next sibling node | `<Lua>` |
+| `]N` | x | 选中下一个兄弟节点 | `<Lua>` |
 | `]Q` | n | :clast | `<Lua>` |
 | `]T` | n | :tlast | `<Lua>` |
 | `]a` | n | :next | `<Lua>` |
-| `]b` | n | Next Buffer | `<Cmd>BufferLineCycleNext<CR>` |
-| `]d` | n | Next Diagnostic | `<Lua>` |
-| `]e` | n | Next Error | `<Lua>` |
+| `]b` | n | 下一个缓冲区 | `<Cmd>BufferLineCycleNext<CR>` |
+| `]d` | n | 下一个诊断 | `<Lua>` |
+| `]e` | n | 下一个错误 | `<Lua>` |
 | `]l` | n | :lnext | `<Lua>` |
-| `]n` | x | Select next node | `<Lua>` |
-| `]q` | n | Next Trouble/Quickfix Item | `<Lua>` |
-| `]t` | n | Next Todo Comment | `<Lua>` |
-| `]w` | n | Next Warning | `<Lua>` |
-| ``` | c | Closeopen action for "``" pair | `v:lua.MiniPairs.closeopen("``", "^[^\\]")` |
-| ``` | i | Closeopen action for "``" pair | `v:lua.MiniPairs.closeopen("``", "^[^\\]")` |
-| `a` | o | Around textobject | `<Lua>` |
-| `a` | x | Around textobject | `<Lua>` |
-| `a%` | x |  | `<Plug>(MatchitVisualTextObject)` |
-| `al` | o | Around last textobject | `<Lua>` |
-| `al` | x | Around last textobject | `<Lua>` |
-| `an` | o | Around next textobject | `<Lua>` |
-| `an` | x | Around next textobject | `<Lua>` |
-| `f` | n |  | `<Lua>` |
-| `f` | o |  | `<Lua>` |
-| `f` | x |  | `<Lua>` |
-| `g%` | n |  | `<Plug>(MatchitNormalBackward)` |
-| `g%` | o |  | `<Plug>(MatchitOperationBackward)` |
-| `g%` | x |  | `<Plug>(MatchitVisualBackward)` |
+| `]n` | x | 选中下一个节点 | `<Lua>` |
+| `]q` | n | 下一个 Trouble/Quickfix 条目 | `<Lua>` |
+| `]t` | n | 下一个 TODO 注释 | `<Lua>` |
+| `]w` | n | 下一个警告 | `<Lua>` |
+| ``` | c | 对 "``" 的闭合/打开操作 | `v:lua.MiniPairs.closeopen("``", "^[^\\]")` |
+| ``` | i | 对 "``" 的闭合/打开操作 | `v:lua.MiniPairs.closeopen("``", "^[^\\]")` |
+| `a` | o | 选中文本对象（含边界） | `<Lua>` |
+| `a` | x | 选中文本对象（含边界） | `<Lua>` |
+| `a%` | x | 选中匹配的括号块 | `<Plug>(MatchitVisualTextObject)` |
+| `al` | o | 选中上一个文本对象（含边界） | `<Lua>` |
+| `al` | x | 选中上一个文本对象（含边界） | `<Lua>` |
+| `an` | o | 选中下一个文本对象（含边界） | `<Lua>` |
+| `an` | x | 选中下一个文本对象（含边界） | `<Lua>` |
+| `f` | n | Flash 字符跳转（向右） | `<Lua>` |
+| `f` | o | Flash 字符跳转（向右） | `<Lua>` |
+| `f` | x | Flash 字符跳转（向右） | `<Lua>` |
+| `g%` | n | 跳到匹配的括号（反向） | `<Plug>(MatchitNormalBackward)` |
+| `g%` | o | 跳到匹配的括号（反向） | `<Plug>(MatchitOperationBackward)` |
+| `g%` | x | 跳到匹配的括号（反向） | `<Plug>(MatchitVisualBackward)` |
 | `gO` | n | vim.lsp.buf.document_symbol() | `<Lua>` |
-| `g[` | n | Move to left "around" | `<Lua>` |
-| `g[` | o | Move to left "around" | `<Lua>` |
-| `g[` | x | Move to left "around" | `<Lua>` |
-| `g]` | n | Move to right "around" | `<Lua>` |
-| `g]` | o | Move to right "around" | `<Lua>` |
-| `g]` | x | Move to right "around" | `<Lua>` |
-| `gc` | n | Toggle comment | `<Lua>` |
-| `gc` | o | Comment textobject | `<Lua>` |
-| `gc` | x | Toggle comment | `<Lua>` |
-| `gcO` | n | Add Comment Above | `O<Esc>Vcx<Esc><Cmd>normal gcc<CR>fxa<BS>` |
-| `gcc` | n | Toggle comment line | `<Lua>` |
-| `gco` | n | Add Comment Below | `o<Esc>Vcx<Esc><Cmd>normal gcc<CR>fxa<BS>` |
+| `g[` | n | 移到左侧环绕 | `<Lua>` |
+| `g[` | o | 移到左侧环绕 | `<Lua>` |
+| `g[` | x | 移到左侧环绕 | `<Lua>` |
+| `g]` | n | 移到右侧环绕 | `<Lua>` |
+| `g]` | o | 移到右侧环绕 | `<Lua>` |
+| `g]` | x | 移到右侧环绕 | `<Lua>` |
+| `gc` | n | 切换注释 | `<Lua>` |
+| `gc` | o | 注释文本对象 | `<Lua>` |
+| `gc` | x | 切换注释 | `<Lua>` |
+| `gcO` | n | 在上方添加注释 | `O<Esc>Vcx<Esc><Cmd>normal gcc<CR>fxa<BS>` |
+| `gcc` | n | 切换行注释 | `<Lua>` |
+| `gco` | n | 在下方添加注释 | `o<Esc>Vcx<Esc><Cmd>normal gcc<CR>fxa<BS>` |
 | `gra` | n | vim.lsp.buf.code_action() | `<Lua>` |
 | `gra` | x | vim.lsp.buf.code_action() | `<Lua>` |
 | `gri` | n | vim.lsp.buf.implementation() | `<Lua>` |
@@ -489,61 +489,61 @@
 | `grr` | n | vim.lsp.buf.references() | `<Lua>` |
 | `grt` | n | vim.lsp.buf.type_definition() | `<Lua>` |
 | `grx` | n | vim.lsp.codelens.run() | `<Lua>` |
-| `gsF` | n | Find left surrounding | `<Lua>` |
-| `gsF` | o | Find left surrounding | `<Lua>` |
-| `gsF` | x | Find left surrounding | `<Lua>` |
-| `gsFl` | n | Find previous left surrounding | `<Lua>` |
-| `gsFl` | o | Find previous left surrounding | `<Lua>` |
-| `gsFl` | x | Find previous left surrounding | `<Lua>` |
-| `gsFn` | n | Find next left surrounding | `<Lua>` |
-| `gsFn` | o | Find next left surrounding | `<Lua>` |
-| `gsFn` | x | Find next left surrounding | `<Lua>` |
-| `gsa` | n | Add surrounding | `<Lua>` |
-| `gsa` | x | Add surrounding to selection | `:<C-U>lua MiniSurround.add("visual")<CR>` |
-| `gsd` | n | Delete surrounding | `<Lua>` |
-| `gsdl` | n | Delete previous surrounding | `<Lua>` |
-| `gsdn` | n | Delete next surrounding | `<Lua>` |
-| `gsf` | n | Find right surrounding | `<Lua>` |
-| `gsf` | o | Find right surrounding | `<Lua>` |
-| `gsf` | x | Find right surrounding | `<Lua>` |
-| `gsfl` | n | Find previous right surrounding | `<Lua>` |
-| `gsfl` | o | Find previous right surrounding | `<Lua>` |
-| `gsfl` | x | Find previous right surrounding | `<Lua>` |
-| `gsfn` | n | Find next right surrounding | `<Lua>` |
-| `gsfn` | o | Find next right surrounding | `<Lua>` |
-| `gsfn` | x | Find next right surrounding | `<Lua>` |
-| `gsh` | n | Highlight surrounding | `<Lua>` |
-| `gshl` | n | Highlight previous surrounding | `<Lua>` |
-| `gshn` | n | Highlight next surrounding | `<Lua>` |
-| `gsr` | n | Replace surrounding | `<Lua>` |
-| `gsrl` | n | Replace previous surrounding | `<Lua>` |
-| `gsrn` | n | Replace next surrounding | `<Lua>` |
-| `gx` | n | Opens filepath or URI under cursor with the system handler (file explorer, web browser, …) | `<Lua>` |
-| `gx` | x | Opens filepath or URI under cursor with the system handler (file explorer, web browser, …) | `<Lua>` |
-| `i` | o | Inside textobject | `<Lua>` |
-| `i` | x | Inside textobject | `<Lua>` |
-| `il` | o | Inside last textobject | `<Lua>` |
-| `il` | x | Inside last textobject | `<Lua>` |
-| `in` | o | Inside next textobject | `<Lua>` |
-| `in` | x | Inside next textobject | `<Lua>` |
-| `j` | n | Down | `v:count == 0 ? 'gj' : 'j'` |
-| `j` | x | Down | `v:count == 0 ? 'gj' : 'j'` |
-| `k` | n | Up | `v:count == 0 ? 'gk' : 'k'` |
-| `k` | x | Up | `v:count == 0 ? 'gk' : 'k'` |
-| `n` | n | Next Search Result | `'Nn'[v:searchforward].'zv'` |
-| `n` | o | Next Search Result | `'Nn'[v:searchforward]` |
-| `n` | x | Next Search Result | `'Nn'[v:searchforward]` |
-| `r` | o | Remote Flash | `<Lua>` |
-| `s` | n | Flash | `<Lua>` |
-| `s` | o | Flash | `<Lua>` |
-| `s` | x | Flash | `<Lua>` |
-| `t` | n |  | `<Lua>` |
-| `t` | o |  | `<Lua>` |
-| `t` | x |  | `<Lua>` |
-| `{` | c | Open action for "{}" pair | `v:lua.MiniPairs.open("{}", "^[^\\]")` |
-| `{` | i | Open action for "{}" pair | `v:lua.MiniPairs.open("{}", "^[^\\]")` |
-| `}` | c | Close action for "{}" pair | `v:lua.MiniPairs.close("{}", "^[^\\]")` |
-| `}` | i | Close action for "{}" pair | `v:lua.MiniPairs.close("{}", "^[^\\]")` |
+| `gsF` | n | 查找左侧环绕 | `<Lua>` |
+| `gsF` | o | 查找左侧环绕 | `<Lua>` |
+| `gsF` | x | 查找左侧环绕 | `<Lua>` |
+| `gsFl` | n | 查找上一个左侧环绕 | `<Lua>` |
+| `gsFl` | o | 查找上一个左侧环绕 | `<Lua>` |
+| `gsFl` | x | 查找上一个左侧环绕 | `<Lua>` |
+| `gsFn` | n | 查找下一个左侧环绕 | `<Lua>` |
+| `gsFn` | o | 查找下一个左侧环绕 | `<Lua>` |
+| `gsFn` | x | 查找下一个左侧环绕 | `<Lua>` |
+| `gsa` | n | 添加环绕 | `<Lua>` |
+| `gsa` | x | 为选区添加环绕 | `:<C-U>lua MiniSurround.add("visual")<CR>` |
+| `gsd` | n | 删除环绕 | `<Lua>` |
+| `gsdl` | n | 删除上一个环绕 | `<Lua>` |
+| `gsdn` | n | 删除下一个环绕 | `<Lua>` |
+| `gsf` | n | 查找右侧环绕 | `<Lua>` |
+| `gsf` | o | 查找右侧环绕 | `<Lua>` |
+| `gsf` | x | 查找右侧环绕 | `<Lua>` |
+| `gsfl` | n | 查找上一个右侧环绕 | `<Lua>` |
+| `gsfl` | o | 查找上一个右侧环绕 | `<Lua>` |
+| `gsfl` | x | 查找上一个右侧环绕 | `<Lua>` |
+| `gsfn` | n | 查找下一个右侧环绕 | `<Lua>` |
+| `gsfn` | o | 查找下一个右侧环绕 | `<Lua>` |
+| `gsfn` | x | 查找下一个右侧环绕 | `<Lua>` |
+| `gsh` | n | 高亮环绕 | `<Lua>` |
+| `gshl` | n | 高亮上一个环绕 | `<Lua>` |
+| `gshn` | n | 高亮下一个环绕 | `<Lua>` |
+| `gsr` | n | 替换环绕 | `<Lua>` |
+| `gsrl` | n | 替换上一个环绕 | `<Lua>` |
+| `gsrn` | n | 替换下一个环绕 | `<Lua>` |
+| `gx` | n | 用系统默认程序打开光标下的路径/URI | `<Lua>` |
+| `gx` | x | 用系统默认程序打开光标下的路径/URI | `<Lua>` |
+| `i` | o | 选中文本对象（内部） | `<Lua>` |
+| `i` | x | 选中文本对象（内部） | `<Lua>` |
+| `il` | o | 选中上一个文本对象（内部） | `<Lua>` |
+| `il` | x | 选中上一个文本对象（内部） | `<Lua>` |
+| `in` | o | 选中下一个文本对象（内部） | `<Lua>` |
+| `in` | x | 选中下一个文本对象（内部） | `<Lua>` |
+| `j` | n | 向下 | `v:count == 0 ? 'gj' : 'j'` |
+| `j` | x | 向下 | `v:count == 0 ? 'gj' : 'j'` |
+| `k` | n | 向上 | `v:count == 0 ? 'gk' : 'k'` |
+| `k` | x | 向上 | `v:count == 0 ? 'gk' : 'k'` |
+| `n` | n | 下一个搜索结果 | `'Nn'[v:searchforward].'zv'` |
+| `n` | o | 下一个搜索结果 | `'Nn'[v:searchforward]` |
+| `n` | x | 下一个搜索结果 | `'Nn'[v:searchforward]` |
+| `r` | o | 远程 Flash 跳转 | `<Lua>` |
+| `s` | n | Flash 快速跳转 | `<Lua>` |
+| `s` | o | Flash 快速跳转 | `<Lua>` |
+| `s` | x | Flash 快速跳转 | `<Lua>` |
+| `t` | n | Flash 字符跳转（向右，停在字符前） | `<Lua>` |
+| `t` | o | Flash 字符跳转（向右，停在字符前） | `<Lua>` |
+| `t` | x | Flash 字符跳转（向右，停在字符前） | `<Lua>` |
+| `{` | c | 对 "{}" 的打开操作 | `v:lua.MiniPairs.open("{}", "^[^\\]")` |
+| `{` | i | 对 "{}" 的打开操作 | `v:lua.MiniPairs.open("{}", "^[^\\]")` |
+| `}` | c | 对 "{}" 的闭合操作 | `v:lua.MiniPairs.close("{}", "^[^\\]")` |
+| `}` | i | 对 "{}" 的闭合操作 | `v:lua.MiniPairs.close("{}", "^[^\\]")` |
 
 ## 三、Neovim 原生快捷键基础
 
