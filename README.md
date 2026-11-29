@@ -1,4 +1,4 @@
-# Neovim 配置（Windows）
+# Neovim 配置（Windows / Debian）
 
 基于 [LazyVim](https://github.com/LazyVim/LazyVim)。
 
@@ -6,28 +6,57 @@
 
 ## 安装
 
-1. 安装 [Neovim](https://github.com/neovim/neovim/releases) 0.11 及以上（当前 0.12.6）。
-2. 安装 `git`、`curl`、`tar`，以及 C 编译器（`gcc` 或 `clang`，用于编译 treesitter parser）。
-3. 安装 clangd（随 LLVM 提供），确保在 `PATH` 上。
-4. 安装 Rust 工具链（[rustup](https://rustup.rs)），并确保 `rust-analyzer` 在 `PATH` 上：
+依赖：Neovim 0.11 及以上（当前 0.12.6）、`git`、`curl`、`tar`、`rg`、`fd`、`fzf`、C 编译器（`gcc` 或 `clang`，用于编译 treesitter parser）、clangd（随 LLVM 提供，确保在 `PATH` 上）。可选 Rust 工具链（[rustup](https://rustup.rs)，`rustup component add rust-analyzer`）。
 
-   ```powershell
-   rustup component add rust-analyzer
-   ```
+### Windows
 
-5. 克隆到配置目录：
+1. 克隆到配置目录：
 
    ```powershell
    git clone <repo-url> "$env:LOCALAPPDATA\nvim"
    ```
 
-6. 复制全局 clang-format 风格文件：
+2. 复制全局 clang-format 风格文件：
 
    ```powershell
    Copy-Item clang-format "$env:USERPROFILE\.clang-format"
    ```
 
-7. 启动 `nvim`，首次启动自动安装插件、treesitter parser 和 mason 工具。
+### Debian / Linux（无 sudo，装到 `~/.local`）
+
+1. 安装 Neovim 和 rg/fd/fzf（GitHub release 二进制，版本与 Windows 端一致）：
+
+   ```bash
+   mkdir -p ~/.local/bin && cd /tmp
+   curl -LO https://github.com/neovim/neovim/releases/download/v0.12.6/nvim-linux-x86_64.tar.gz
+   tar xzf nvim-linux-x86_64.tar.gz -C ~/.local
+   ln -sf ~/.local/nvim-linux-x86_64/bin/nvim ~/.local/bin/nvim
+
+   curl -LO https://github.com/BurntSushi/ripgrep/releases/download/16.0.0/ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
+   tar xzf ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
+   cp ripgrep-16.0.0-x86_64-unknown-linux-musl/rg ~/.local/bin/
+
+   curl -LO https://github.com/sharkdp/fd/releases/download/v10.5.2/fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz
+   tar xzf fd-v10.5.2-x86_64-unknown-linux-musl.tar.gz
+   cp fd-v10.5.2-x86_64-unknown-linux-musl/fd ~/.local/bin/
+
+   curl -LO https://github.com/junegunn/fzf/releases/download/v0.75.0/fzf-0.75.0-linux_amd64.tar.gz
+   tar xzf fzf-0.75.0-linux_amd64.tar.gz
+   mv fzf ~/.local/bin/
+   ```
+
+2. 克隆到配置目录，并复制 clang-format：
+
+   ```bash
+   git clone <repo-url> ~/.config/nvim
+   cp ~/.config/nvim/clang-format ~/.clang-format
+   ```
+
+3. 重新登录（`~/.profile` 会把 `~/.local/bin` 加进 `PATH`），启动 `nvim`。
+
+### 首次启动
+
+自动安装插件、treesitter parser 和 mason 工具。
 
 ## 键位
 
@@ -65,8 +94,8 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 - which-key 菜单中文化：按空格弹出的键位提示显示中文描述（`lua/config/keymap_zh.lua` 由 KEYMAPS.md 生成；LSP 等缓冲区局部键仍为英文）。
 - smear-cursor：光标移动的拖尾动画（透明背景下启用 `transparent_bg`）。
 - nvim-ufo：基于 treesitter 的折叠美化。
-- 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.15），tokyonight 开启透明（含浮窗/侧栏/内联提示），Neovim 不遮挡壁纸。终端设置不在本仓库。
-- 启动页（snacks dashboard）：`f` 找文件、`g` 全文搜索、`r` 最近文件、`p` 项目历史；Projects 历史库用系统 `winsqlite3.dll`，不联网下载。
+- 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.15），tokyonight 开启透明（含浮窗/侧栏/内联提示），Neovim 不遮挡壁纸；Linux 端透明设置保留（无壁纸时即终端背景色）。终端设置不在本仓库。
+- 启动页（snacks dashboard）：`f` 找文件、`g` 全文搜索、`r` 最近文件、`p` 项目历史；Projects 历史库 Windows 用系统 `winsqlite3.dll`、Linux 用系统 `libsqlite3.so.0`，不联网下载。
 
 ## Rust
 
@@ -80,7 +109,7 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 
 ## Mason
 
-`:Mason` 安装的工具在 `%LOCALAPPDATA%\nvim-data\mason`，不写入本仓库。
+`:Mason` 安装的工具在 Windows 的 `%LOCALAPPDATA%\nvim-data\mason`、Linux 的 `~/.local/share/nvim/mason`，不写入本仓库。
 新装的 LSP 需要在 `lua/plugins/lsp.lua` 的 `servers` 里启用（Rust 例外，用 rustaceanvim）。
 
 ## 目录

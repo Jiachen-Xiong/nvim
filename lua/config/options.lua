@@ -1,7 +1,9 @@
 -- 全局选项，在插件加载前生效。
 
--- curl 配置目录（curl/.curlrc 关闭证书吊销检查）。
-vim.env.CURL_HOME = vim.fs.joinpath(vim.fn.stdpath("config"), "curl")
+-- curl 配置目录（curl/.curlrc 关闭证书吊销检查，只有 Windows/Schannel 需要）。
+if vim.fn.has("win32") == 1 then
+    vim.env.CURL_HOME = vim.fs.joinpath(vim.fn.stdpath("config"), "curl")
+end
 
 -- 4 空格缩进。
 vim.opt.expandtab = true
