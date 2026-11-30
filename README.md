@@ -94,6 +94,9 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 - which-key 菜单中文化：按空格弹出的键位提示显示中文描述（`lua/config/keymap_zh.lua` 由 KEYMAPS.md 生成；LSP 等缓冲区局部键仍为英文）。
 - smear-cursor：光标移动的拖尾动画（透明背景下启用 `transparent_bg`）。
 - nvim-ufo：基于 treesitter 的折叠美化。
+- fidget.nvim：右下角显示 LSP 索引进度（clangd / rust-analyzer 启动时）。
+- colorful-winsep：分屏分割线高亮成主题蓝（静态、无动画）。
+- nvim-scrollview：右侧悬浮滚动条，只在当前窗口显示，仪表盘/选择器里不出现。
 - 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.15），tokyonight 开启透明（含浮窗/侧栏/内联提示），Neovim 不遮挡壁纸；Linux 端透明设置保留（无壁纸时即终端背景色）。终端设置不在本仓库。
 - 启动页（snacks dashboard）：`f` 找文件、`g` 全文搜索、`r` 最近文件、`p` 项目历史；Projects 历史库 Windows 用系统 `winsqlite3.dll`、Linux 用系统 `libsqlite3.so.0`，不联网下载。
 
@@ -127,6 +130,7 @@ lua/plugins/snacks.lua   文件浏览器
 lua/plugins/surround.lua 环绕符号
 lua/plugins/rust.lua     Rust 调试适配器（Windows codelldb 路径修正）
 lua/plugins/ui.lua       彩虹括号、Markdown 渲染、光标拖尾、折叠
+lua/plugins/ice-extras.lua  LSP 进度、分割线高亮、滚动条（借鉴 IceNvim）
 lua/plugins/colorscheme.lua  tokyonight 透明背景
 lua/plugins/which-key.lua    which-key 菜单中文化
 clang-format             clang-format 风格

@@ -10,6 +10,8 @@ return {
                 sidebars = "transparent",
                 floats = "transparent",
             },
+            -- 光标行/80 列的“半透明”是 kitty 侧的 transparent_background_colors 按色值匹配做的
+            -- （kitty.conf），改 tokyonight 风格导致这两个色值变化时，kitty.conf 也要同步。
             -- 内联类型提示（rust-analyzer 的 i32 等）默认带实心底色，会挡壁纸。
             on_highlights = function(hl)
                 if hl.LspInlayHint then
