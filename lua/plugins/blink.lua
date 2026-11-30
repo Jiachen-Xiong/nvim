@@ -37,14 +37,22 @@ return {
     { "rafamadriz/friendly-snippets", enabled = false, optional = true },
     {
         "saghen/blink.cmp",
+        dependencies = { "fang2hou/blink-copilot" },
         opts = {
             keymap = {
                 preset = "super-tab",
             },
             sources = {
+                default = { "lsp", "path", "snippets", "buffer", "copilot" },
                 providers = {
                     lsp = {
                         transform_items = filter_c_snippets,
+                    },
+                    copilot = {
+                        name = "copilot",
+                        module = "blink-copilot",
+                        score_offset = 100,
+                        async = true,
                     },
                 },
             },
