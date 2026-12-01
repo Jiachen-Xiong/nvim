@@ -64,7 +64,8 @@
 | --- | --- |
 | `<Tab>` | 确认补全候选 |
 | `<Enter>` | 换行 |
-| `<leader>e` | 文件浏览器 |
+| `<leader>e` | 文件浏览器（项目根目录） |
+| `<leader>E` | 文件浏览器（yazi，当前文件目录） |
 | `<leader>ch` | C/C++ 源文件与头文件切换 |
 | `<leader>cR` | Rust 代码操作 |
 | `<leader>dr` | Rust 调试目标（非 Rust 文件为调试 REPL） |
@@ -99,6 +100,7 @@ LazyVim 默认已带 tokyonight、lualine、bufferline、noice、snacks（仪表
 - nvim-scrollview：右侧悬浮滚动条，只在当前窗口显示，仪表盘/选择器里不出现。
 - 背景：Windows Terminal 的 `profiles.defaults` 使用 `Pictures\vscode-bg\furina.jpg`（`backgroundImageOpacity` 0.15），tokyonight 开启透明（含浮窗/侧栏/内联提示），Neovim 不遮挡壁纸；Linux 端透明设置保留（无壁纸时即终端背景色）。终端设置不在本仓库。
 - 启动页（snacks dashboard）：`f` 找文件、`g` 全文搜索、`r` 最近文件、`p` 项目历史；Projects 历史库 Windows 用系统 `winsqlite3.dll`、Linux 用系统 `libsqlite3.so.0`，不联网下载。
+- 文件浏览器：`<leader>e` 用 snacks explorer（`LazyVim.root()` 检测项目根：LSP / `.git` / `lua/`），`<leader>E` 用 yazi 浮窗（从当前缓冲区文件所在目录开始，无文件名时用 nvim 当前目录）。yazi 里 `<C-s>` 用 snacks picker 搜索、`<C-g>` 用 grug-far 搜索替换。
 
 ## Rust
 
@@ -126,7 +128,8 @@ lua/config/autocmds.lua  保存补末行空行
 lua/config/keymap_zh.lua which-key 中文描述（由 KEYMAPS.md 生成）
 lua/plugins/lsp.lua      clangd
 lua/plugins/blink.lua    补全
-lua/plugins/snacks.lua   文件浏览器
+lua/plugins/snacks.lua   文件浏览器（snacks explorer）
+lua/plugins/yazi.lua     文件浏览器（<leader>E，yazi 浮窗）
 lua/plugins/surround.lua 环绕符号
 lua/plugins/rust.lua     Rust 调试适配器（Windows codelldb 路径修正）
 lua/plugins/ui.lua       彩虹括号、Markdown 渲染、光标拖尾、折叠

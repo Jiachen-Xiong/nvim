@@ -14,7 +14,7 @@ return {
     { [==[<leader><Tab>l]==], desc = [==[最后一个标签页]==] },
     { [==[<leader><Tab>o]==], desc = [==[关闭其他标签页]==] },
     { [==[<leader>?]==], desc = [==[当前缓冲区键位（which-key）]==] },
-    { [==[<leader>E]==], desc = [==[文件浏览器（当前目录）]==] },
+    { [==[<leader>E]==], desc = [==[文件浏览器 yazi（当前文件目录）]==] },
     { [==[<leader>K]==], desc = [==[关键字程序（K 原义）]==] },
     { [==[<leader>L]==], desc = [==[LazyVim 更新日志]==] },
     { [==[<leader>S]==], desc = [==[选择草稿缓冲区]==] },

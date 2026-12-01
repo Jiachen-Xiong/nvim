@@ -18,7 +18,8 @@
 
 | 键 | 模式 | 作用 | 出处 |
 | --- | --- | --- | --- |
-| `<leader>e` / `<leader>E` | n | 文件浏览器（项目根目录 / 当前目录） | LazyVim snacks explorer |
+| `<leader>e` | n | 文件浏览器（项目根目录） | LazyVim snacks explorer |
+| `<leader>E` | n | 文件浏览器（当前文件目录，yazi 浮窗） | yazi.nvim |
 | `<Tab>` | i | 确认补全候选（super-tab 预设） | blink.cmp（缓冲区局部） |
 | `<Enter>` | i | 普通换行（super-tab 不占用 Enter） | 同上 |
 | `<leader>ch` | n | C/C++ 源文件 ↔ 头文件切换 | clangd 配置（C/C++ 缓冲区局部） |
@@ -105,6 +106,22 @@
 | `<a-m>` | 最大化 / 还原 |
 | `?` | 显示全部按键帮助 |
 
+**yazi 浮窗（`<leader>E`，yazi.nvim 默认键）**
+
+| 键 | 作用 |
+| --- | --- |
+| `<Enter>` / `q` | 打开选中文件 / 关闭 yazi（yazi 自身键位） |
+| `<F1>` | 显示 yazi.nvim 帮助 |
+| `<C-v>` / `<C-x>` | 垂直 / 水平分屏打开 |
+| `<C-t>` | 新标签页打开 |
+| `<C-q>` | 选中文件送入快速修复列表 |
+| `<C-s>` | 在 yazi 当前目录搜索（snacks picker） |
+| `<C-g>` | 在 yazi 当前目录搜索替换（grug-far） |
+| `<C-y>` | 复制选中文件的相对路径 |
+| `<Tab>` | 跳到 Neovim 已打开的缓冲区 |
+| `<C-\>` | 把 Neovim 工作目录切到 yazi 当前目录 |
+| `<C-o>` | 选择窗口打开 |
+
 ## 二、全部已生效映射（自动导出，共 433 条）
 
 按按键字典序排列。说明已翻译为中文；`:help` 开头的原生默认映射保留原文。
@@ -125,7 +142,7 @@
 | `<leader><Tab>l` | n | 最后一个标签页 | `<Cmd>tablast<CR>` |
 | `<leader><Tab>o` | n | 关闭其他标签页 | `<Cmd>tabonly<CR>` |
 | `<leader>?` | n | 当前缓冲区键位（which-key） | `<Lua>` |
-| `<leader>E` | n | 文件浏览器（当前目录） | ` fE` |
+| `<leader>E` | n | 文件浏览器 yazi（当前文件目录） | `<Lua>` |
 | `<leader>K` | n | 关键字程序（K 原义） | `<Cmd>norm! K<CR>` |
 | `<leader>L` | n | LazyVim 更新日志 | `<Lua>` |
 | `<leader>S` | n | 选择草稿缓冲区 | `<Lua>` |

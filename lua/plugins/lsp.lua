@@ -26,6 +26,8 @@ return {
                         { "<leader>ch", "<cmd>LspClangdSwitchSourceHeader<cr>", desc = "Switch Source/Header (C/C++)" },
                     },
                 },
+                -- Makefile 补全/诊断（autotools-language-server，经 mason 安装）。
+                autotools_ls = {},
             },
         },
     },
